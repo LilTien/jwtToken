@@ -1,0 +1,8 @@
+Crow/
+build/
+vcpkg/
+build/
+bin/
+
+#file
+./jwt.cpp
