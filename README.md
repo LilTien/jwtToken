@@ -65,4 +65,4 @@ export JWT_SECRET="your_super_secret_key"
 ```
 
 ## Api Endpoint
-- GET /
+- GET /generate-token
